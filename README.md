@@ -89,38 +89,9 @@ Email             : ayush0858e@gmail.com
 
 ## Live Interactive Simulations
 
-> Real screenshots from my open-access platform **[OpenNet Academy](https://ayushkp930.github.io/opennet-academy/#/learn?tab=lab)** — featuring **10 live click-to-run security & networking simulations** (`PacketBuilder`, `OSI 7-Layer`, `TCP/IP`, `PCI-DSS v4.0`, `GDPR`, `HIPAA`, `ISO 27001`, `SOC 2`, `NIST CSF 2.0`, `India DPDP Act 2023`) with real-time **Fault Injection** and event logs.
+**[OpenNet Academy](https://ayushkp930.github.io/opennet-academy/#/learn?tab=lab)** — Open-access platform with **10 live click-to-run simulations** (`PacketBuilder`, `OSI 7-Layer`, `TCP/IP`, `PCI-DSS v4.0`, `GDPR`, `HIPAA`, `ISO 27001`, `SOC 2`, `NIST CSF 2.0`, `India DPDP Act 2023`), real-time **Fault Injection**, and event logs.
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://ayushkp930.github.io/opennet-academy/#/learn?tab=lab">
-        <img src="https://raw.githubusercontent.com/ayushkp930/opennet-academy/main/docs/screenshots/packet-builder.png" alt="Live PacketBuilder Sandbox — 4-hop routing, ACL, QoS, and MTU evaluation" width="100%" />
-      </a>
-      <br /><sub><strong>PacketBuilder Sandbox</strong> — Live Routing, Firewall ACL, DSCP &amp; MTU Evaluator</sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://ayushkp930.github.io/opennet-academy/#/learn?tab=lab">
-        <img src="https://raw.githubusercontent.com/ayushkp930/opennet-academy/main/docs/screenshots/nist-csf-simulation.png" alt="NIST CSF 2.0 6-Function Cyber Resilience Wheel live simulation" width="100%" />
-      </a>
-      <br /><sub><strong>NIST CSF 2.0 Wheel</strong> — Govern → Identify → Protect → Detect → Respond → Recover</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://ayushkp930.github.io/opennet-academy/#/learn?tab=lab">
-        <img src="https://raw.githubusercontent.com/ayushkp930/opennet-academy/main/docs/screenshots/osi-simulation.png" alt="OSI 7-Layer Live Encapsulation and Decapsulation simulation" width="100%" />
-      </a>
-      <br /><sub><strong>OSI 7-Layer Stack</strong> — Live Header Wrapping, FCS Checksum Fault &amp; Event Log</sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://ayushkp930.github.io/opennet-academy/#/">
-        <img src="https://raw.githubusercontent.com/ayushkp930/opennet-academy/main/docs/screenshots/dashboard.png" alt="OpenNet Academy Network Command Dashboard with live PacketFlow" width="100%" />
-      </a>
-      <br /><sub><strong>Command Deck</strong> — Live PacketFlow Telemetry, Streak &amp; 30-Step Gate Queue</sub>
-    </td>
-  </tr>
-</table>
+<a href="https://ayushkp930.github.io/opennet-academy/#/learn?tab=lab"><img src="https://img.shields.io/badge/Open_Live_Lab-ayushkp930.github.io%2Fopennet--academy-14B8A6?style=for-the-badge&labelColor=0F172A&logo=wireshark&logoColor=14B8A6" alt="Open Live Lab — OpenNet Academy" /></a>
 
 ---
 
