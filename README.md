@@ -1,39 +1,93 @@
 <div align="center">
 
-<!-- Minimal Cyber Command Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0C10,45:0F1B2B,100:082F49&height=205&section=header&text=Ayush%20%7C%20SOC%20Analyst&fontSize=42&fontColor=D9F269&fontAlignY=37&desc=Blue%20Team%20%E2%80%A2%20Detection%20Engineering%20%E2%80%A2%20Cloud%20Security%20%E2%80%A2%20AI%20Security%20Workflows&descAlignY=60&descSize=15&descColor=22D3EE&animation=fadeIn" width="100%" alt="Ayush — SOC Analyst Banner" />
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:14B8A6&height=210&section=header&text=Ayush%20Kumar%20Patel&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=SOC%20Analyst%20%7C%20Detection%20Engineering%20%7C%20Cloud%20Security&descAlignY=61&descSize=16&descColor=F8FAFC&animation=fadeIn" width="100%" alt="Ayush Kumar Patel — SOC Analyst Banner" />
 
-<!-- Animated SOC Role Line -->
+<!-- Typing SVG -->
 <a href="https://www.ayush-cyber-def.tech/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=SOC+Analyst+%7C+Alert+Triage+%26+Incident+Response;Detection+Engineering+%7C+SIEM+%E2%80%A2+SOAR+%E2%80%A2+MITRE+ATT%26CK;Cloud+Security+(AWS+%26+GCP)+%7C+Threat+Hunting;AI+Prompt+Engineering+for+Automated+SOC+Triage" alt="SOC Analyst Role Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=720&lines=Blue+Team+%26+SOC+Operations+(L1%2FL2);SIEM+%26+SOAR+Detection+Engineering;Threat+Hunting+%7C+MITRE+ATT%26CK+%7C+DFIR;Cloud+Security+%26+AI-Assisted+Triage" alt="SOC Analyst Role Typing Animation" />
 </a>
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ayush--cyber--def.tech-D9F269?style=for-the-badge&logo=shield&logoColor=0D0E10)](https://www.ayush-cyber-def.tech/)
-[![Live Lab](https://img.shields.io/badge/LIVE_SIMULATION_LAB-OpenNet_Academy-22D3EE?style=for-the-badge&logo=wireshark&logoColor=0D0E10)](https://ayushkp930.github.io/opennet-academy/#/learn?tab=lab)
-[![Live SOAR](https://img.shields.io/badge/LIVE_AI_SOAR-PhishMatrix-A855F7?style=for-the-badge&logo=virustotal&logoColor=white)](https://phish-matrix.vercel.app)
-[![Views](https://komarev.com/ghpvc/?username=ayushkp930&label=PROFILE+VIEWS&color=34D399&style=for-the-badge)](https://github.com/ayushkp930)
+<!-- Quick-Action Badges -->
+<a href="https://www.ayush-cyber-def.tech/"><img src="https://img.shields.io/badge/Portfolio-ayush--cyber--def.tech-0EA5E9?style=for-the-badge&labelColor=0F172A&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBFQTVFOSI%2BPHBhdGggZD0iTTEyIDJMNCA1djYuMDljMCA1LjA1IDMuNDEgOS43NiA4IDEwLjkxIDQuNTktMS4xNSA4LTUuODYgOC0xMC45MVY1bC04LTN6bS0xIDE0bC0zLjUtMy41IDEuNDEtMS40MUwxMSAxMy4xN2w0LjU5LTQuNThMMTcgMTBsLTYgNnoiLz48L3N2Zz4%3D" alt="Portfolio" /></a>
+<a href="https://ayushkp930.github.io/opennet-academy/#/learn?tab=lab"><img src="https://img.shields.io/badge/Live_Simulations-OpenNet_Academy-14B8A6?style=for-the-badge&labelColor=0F172A&logo=wireshark&logoColor=14B8A6" alt="Live Simulations: OpenNet Academy" /></a>
+<a href="https://www.linkedin.com/in/ayush-kumar-patel-5a7985368"><img src="https://img.shields.io/badge/LinkedIn-Connect-6366F1?style=for-the-badge&labelColor=0F172A&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYzNjZGMSI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+<a href="https://tryhackme.com/p/Kshatantra"><img src="https://img.shields.io/badge/TryHackMe-Kshatantra-14B8A6?style=for-the-badge&labelColor=0F172A&logo=tryhackme&logoColor=14B8A6" alt="TryHackMe" /></a>
+<a href="https://profile.hackthebox.com/profile/019d526d-dbbd-71f6-91b5-494f42fe4cee"><img src="https://img.shields.io/badge/Hack_The_Box-Profile-0EA5E9?style=for-the-badge&labelColor=0F172A&logo=hackthebox&logoColor=0EA5E9" alt="Hack The Box" /></a>
 
 </div>
 
 ---
 
-## 🛡️ SOC Analyst Profile
+## SOC Analyst Profile
 
-**SOC Analyst & Blue Team Builder** focused on real-world alert investigation, SIEM/SOAR detection engineering, network packet forensics, cloud posture defense, and **AI-assisted threat triage using Prompt Engineering**.
+Blue Team builder specializing in alert investigation, SIEM/SOAR detection engineering, and packet forensics across enterprise and cloud environments. Focused on cutting MTTD/MTTR through automated correlation, MITRE ATT&CK-mapped rules, cloud posture defense, and AI-assisted triage.
 
 ```yaml
-Role Focus     : SOC Analyst (L1/L2) · Detection Engineering · Cloud Security
-Core Mission   : Reduce MTTD/MTTR through automated correlation, Sigma rules & AI triage
-Primary Lang   : Python
-Location       : Varanasi, Uttar Pradesh, India
-Live Portfolio : https://www.ayush-cyber-def.tech/
+Role Focus        : SOC Analyst (L1/L2) · Detection Engineering · Cloud Security
+Core Mission      : Reduce MTTD/MTTR through automated correlation, Sigma rules & AI triage
+Primary Languages : Python, PowerShell, Bash, SQL
+Location          : Varanasi, Uttar Pradesh, India
+Portfolio         : https://www.ayush-cyber-def.tech/
+Email             : ayush0858e@gmail.com
 ```
 
 ---
 
-## ⚡ Live Interactive Simulations
+## Popular SOC & Security Tools
+
+<div align="center">
+
+### SIEM, SOAR & Detection
+
+![Wazuh](https://img.shields.io/badge/Wazuh-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBFQTVFOSI%2BPHBhdGggZD0iTTEyIDJMNCA1LjV2NmMwIDUuMSAzLjQgOS43IDggMTAuOSA0LjYtMS4yIDgtNS44IDgtMTAuOXYtNkwxMiAyem0zLjcgMTMuOGgtMS44bC0xLjktNS0xLjkgNUg4LjNMNi4yIDguN2gxLjlsMS4yIDQuNiAxLjgtNC42aDEuOGwxLjggNC42IDEuMi00LjZoMS45bC0yLjEgNy4xeiIvPjwvc3ZnPg%3D%3D)
+![Splunk](https://img.shields.io/badge/Splunk-0F172A?style=for-the-badge&logo=splunk&logoColor=0EA5E9)
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBFQTVFOSI%2BPHBhdGggZD0iTTEyIDJMMyA3djZjMCA1IDMuOCA5LjYgOSAxMSA1LjItMS40IDktNiA5LTExVjdsLTktNXptMCA0LjJsNSAyLjh2My44YzAgMi45LTIgNS42LTUgNi42LTMtMS01LTMuNy01LTYuNlY5bDUtMi44eiIvPjwvc3ZnPg%3D%3D)
+![ELK Stack](https://img.shields.io/badge/ELK_Stack-0F172A?style=for-the-badge&logo=elasticstack&logoColor=0EA5E9)
+![Shuffle SOAR](https://img.shields.io/badge/Shuffle_SOAR-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBFQTVFOSI%2BPHBhdGggZD0iTTEwLjU5IDkuMTdMNS40MSA0IDQgNS40MWw1LjE3IDUuMTcgMS40Mi0xLjQxek0xNC41IDRsMi4wNCAyLjA0TDQgMTguNTkgNS40MSAyMCAxNy45NiA3LjQ2IDIwIDkuNVY0aC01LjV6bS4zMyA5LjQxbC0xLjQxIDEuNDEgMy4xMyAzLjEzTDE0LjUgMjBIMjB2LTUuNWwtMi4wNCAyLjA0LTMuMTMtMy4xM3oiLz48L3N2Zz4%3D)
+![Sigma Rules](https://img.shields.io/badge/Sigma_Rules-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBFQTVFOSI%2BPHBhdGggZD0iTTE4IDRINnYybDYuNSA2TDYgMTh2MmgxMnYtM2gtN2w1LTUtNS01aDdWNHoiLz48L3N2Zz4%3D)
+
+### Endpoint, Network & Threat Intel
+
+![Sysmon](https://img.shields.io/badge/Sysmon-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzE0QjhBNiI%2BPHBhdGggZD0iTTIxIDNIM2EyIDIgMCAwIDAtMiAydjExYTIgMiAwIDAgMCAyIDJoN3YySDh2Mmg4di0yaC0ydi0yaDdhMiAyIDAgMCAwIDItMlY1YTIgMiAwIDAgMC0yLTJ6bTAgMTNIM1Y1aDE4djExem0tNi41LTUuNUwxMyA3bC0yLjUgNS0xLjUtMi41SDV2MmgyLjhsMi43IDQuNSAyLjUtNSAxLjMgMi41SDE5di0yaC00LjV6Ii8%2BPC9zdmc%2B)
+![Wireshark](https://img.shields.io/badge/Wireshark-0F172A?style=for-the-badge&logo=wireshark&logoColor=14B8A6)
+![Suricata](https://img.shields.io/badge/Suricata-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzE0QjhBNiI%2BPHBhdGggZD0iTTEyIDJDOS41IDYgNyA4LjUgNyAxMmE1IDUgMCAwIDAgMTAgMGMwLTEuNi0uNi0zLjEtMS41LTQuMy0uMyAxLjItMS4xIDIuMS0yLjEgMi41LjQtMi44LS4yLTUuNy0xLjQtOC4yem0wIDE2YTMgMyAwIDAgMS0zLTNjMC0xLjIuNi0yLjMgMS41LTMuMi4xIDEgLjYgMS45IDEuNSAyLjQuOS0uNSAxLjQtMS40IDEuNS0yLjQuOS45IDEuNSAyIDEuNSAzLjJhMyAzIDAgMCAxLTMgM3oiLz48L3N2Zz4%3D)
+![Zeek](https://img.shields.io/badge/Zeek-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzE0QjhBNiI%2BPHBhdGggZD0iTTEyIDJhMyAzIDAgMCAwLTEgNS44M1YxMEg3YTIgMiAwIDAgMC0yIDJ2Mi4xN0EzIDMgMCAxIDAgNyAxNC4xN1YxMmgxMHYyLjE3YTMgMyAwIDEgMCAyIDBWMTJhMiAyIDAgMCAwLTItMmgtNFY3LjgzQTMgMyAwIDAgMCAxMiAyeiIvPjwvc3ZnPg%3D%3D)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-0F172A?style=for-the-badge&logo=virustotal&logoColor=14B8A6)
+![Nmap](https://img.shields.io/badge/Nmap-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzE0QjhBNiI%2BPHBhdGggZD0iTTEyIDQuNUM3IDQuNSAyLjcgNy42IDEgMTJjMS43IDQuNCA2IDcuNSAxMSA3LjVzOS4zLTMuMSAxMS03LjVjLTEuNy00LjQtNi03LjUtMTEtNy41em0wIDEyLjVhNSA1IDAgMSAxIDAtMTAgNSA1IDAgMCAxIDAgMTB6bTAtOGEzIDMgMCAxIDAgMCA2IDMgMyAwIDAgMCAwLTZ6Ii8%2BPC9zdmc%2B)
+
+### Cloud, Forensics & Automation
+
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=6366F1)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-0F172A?style=for-the-badge&logo=googlecloud&logoColor=6366F1)
+![AWS](https://img.shields.io/badge/AWS-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYzNjZGMSI%2BPHBhdGggZD0iTTE5LjM1IDEwLjA0QTcuNDkgNy40OSAwIDAgMCAxMiA0QzkuMTEgNCA2LjYgNS42NCA1LjM1IDguMDRBNiA2IDAgMCAwIDYgMjBoMTNhNSA1IDAgMCAwIC4zNS05Ljk2eiIvPjwvc3ZnPg%3D%3D)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYzNjZGMSI%2BPHBhdGggZD0iTTMgM2g1djVIM1Yzem02LjUgMGg1djVoLTVWM3pNMTYgM2g1djVoLTVWM3pNMyA5LjVoNXY1SDN2LTV6bTYuNSAwaDV2NWgtNXYtNXptNi41IDBoNXY1aC01di01ek0zIDE2aDV2NUgzdi01em02LjUgMGg1djVoLTV2LTV6bTYuNSAwaDV2NWgtNXYtNXoiLz48L3N2Zz4%3D)
+![Volatility](https://img.shields.io/badge/Volatility-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzYzNjZGMSI%2BPHBhdGggZD0iTTIgMTNoNGwyLjUtNyAzLjUgMTIgMy05IDIgNGg1di0yaC0zLjhsLTMuNC02LjgtMi44IDguMy0zLjUtMTJMNC42IDExSDJ2MnoiLz48L3N2Zz4%3D)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-0F172A?style=for-the-badge&logo=kalilinux&logoColor=6366F1)
+
+</div>
+
+---
+
+## Featured SOC & Blue Team Projects
+
+| Project Name | Domain | Key Capabilities | Link |
+| :--- | :--- | :--- | :---: |
+| **[vektor-asoc](https://github.com/ayushkp930/vektor-asoc)** | Autonomous SOC (ASOC) | Zero-dependency platform with live Windows/WSL/Syslog collectors, **35 MITRE ATT&CK rules**, SOAR triage & OWASP Top 10 hardening | [View Repo](https://github.com/ayushkp930/vektor-asoc) |
+| **[Sentriq](https://github.com/ayushkp930/Sentriq)** | SIEM & Correlation | Zero-dependency console + Python 3.11+ server for event deduplication, account/host correlation, Wazuh feed monitoring & **32 replay scenarios** | [View Repo](https://github.com/ayushkp930/Sentriq) |
+| **[SOC-Detection-Engineering-Lab](https://github.com/ayushkp930/SOC-Detection-Engineering-Lab)** | Detection Engineering | Wazuh SIEM + Sysmon + VirusTotal TI + Shuffle SOAR automation, custom rules, MITRE ATT&CK mapping & real-time Discord alerting | [View Repo](https://github.com/ayushkp930/SOC-Detection-Engineering-Lab) |
+| **[Wazuh-SOC-Home-Lab](https://github.com/ayushkp930/Wazuh-SOC-Home-Lab)** | SOC Home Lab | Two-endpoint Wazuh 5.0.0 lab (Windows 11 + Kali WSL), registry deletion FIM investigation, MITRE ATT&CK mapping & 60-second demo | [View Repo](https://github.com/ayushkp930/Wazuh-SOC-Home-Lab) |
+| **[PhishMatrix](https://github.com/ayushkp930/PhishMatrix)** | Threat Intel & AI SOAR | Serverless 6-layer phishing triage, **12 async OSINT feeds**, active deception honeypots & waterfall AI SOC analyst engine | [Live Demo](https://phish-matrix.vercel.app) · [View Repo](https://github.com/ayushkp930/PhishMatrix) |
+| **[CloudSentinel](https://github.com/ayushkp930/CloudSentinel)** | AWS CSPM | Local-first AWS posture assessment & CloudTrail analytics with **9 deterministic rules**, risk scoring & Streamlit dashboard (`Python`) | [View Repo](https://github.com/ayushkp930/CloudSentinel) |
+| **[Data-Breach-Response-with-BCDR-Strategy](https://github.com/ayushkp930/Data-Breach-Response-with-BCDR-Strategy)** | GCP Incident Response & BCDR | Breach containment, Security Command Center (SCC) remediation, VPC firewall hardening, storage security & PCI-DSS alignment | [View Repo](https://github.com/ayushkp930/Data-Breach-Response-with-BCDR-Strategy) |
+| **[OpenNet Academy](https://github.com/ayushkp930/opennet-academy)** | Networking & GRC Lab | 30 sequential steps, **10 live packet & compliance simulators** (OSI, TCP, DNSSEC, QUIC, PQC, eBPF) & SHA-256 QR Master Certificate | [Live Demo](https://ayushkp930.github.io/opennet-academy/#/) · [View Repo](https://github.com/ayushkp930/opennet-academy) |
+| **[zero-hour](https://github.com/ayushkp930/zero-hour)** | IR Simulation Game | Offline real-time SOC incident response thriller for Windows x64 — ransomware triage, evidence review, Endless & Pen-Test modes | [Release](https://github.com/ayushkp930/zero-hour/releases/tag/v1.0.0) · [View Repo](https://github.com/ayushkp930/zero-hour) |
+
+---
+
+## Live Interactive Simulations
 
 > Real screenshots from my open-access platform **[OpenNet Academy](https://ayushkp930.github.io/opennet-academy/#/learn?tab=lab)** — featuring **10 live click-to-run security & networking simulations** (`PacketBuilder`, `OSI 7-Layer`, `TCP/IP`, `PCI-DSS v4.0`, `GDPR`, `HIPAA`, `ISO 27001`, `SOC 2`, `NIST CSF 2.0`, `India DPDP Act 2023`) with real-time **Fault Injection** and event logs.
 
@@ -70,42 +124,13 @@ Live Portfolio : https://www.ayush-cyber-def.tech/
 
 ---
 
-## 🎯 Featured SOC & Blue Team Projects
-
-| Project | Role / Domain | Key Capabilities | Access |
-| :--- | :--- | :--- | :---: |
-| **[vektor-asoc](https://github.com/ayushkp930/vektor-asoc)** | Autonomous SOC (ASOC) | Live Windows/WSL/Syslog collectors, **35 MITRE ATT&CK rules**, SOAR triage & OWASP hardening | [Repo](https://github.com/ayushkp930/vektor-asoc) |
-| **[PhishMatrix](https://github.com/ayushkp930/PhishMatrix)** | Threat Intel & AI SOAR | 6-layer phishing triage, **12 async OSINT feeds**, honeypots & waterfall AI SOC analyst engine | [Live](https://phish-matrix.vercel.app) · [Repo](https://github.com/ayushkp930/PhishMatrix) |
-| **[Sentriq](https://github.com/ayushkp930/Sentriq)** | SIEM & Correlation | Alert deduplication, host/account correlation, Wazuh feed monitoring & **32 replay scenarios** | [Repo](https://github.com/ayushkp930/Sentriq) |
-| **[Advanced SOC & Threat Detection](https://github.com/ayushkp930/Advanced-SOC-and-Threat-Detection)** | Threat Hunting & DFIR | Sliver C2 detection (`Zeek`/`Suricata`), fileless LotL (`ELK`/`Sigma`), `Volatility` forensics & Splunk exfil hunting | [Repo](https://github.com/ayushkp930/Advanced-SOC-and-Threat-Detection) |
-| **[CloudSentinel](https://github.com/ayushkp930/CloudSentinel)** | AWS CSPM | Automated cloud security posture assessment & misconfiguration detection (`Python`) | [Repo](https://github.com/ayushkp930/CloudSentinel) |
-| **[SOC Detection Engineering Lab](https://github.com/ayushkp930/SOC-Detection-Engineering-Lab)** | Detection Lab | Wazuh SIEM + Sysmon + VirusTotal TI + Shuffle SOAR + MITRE mapping + real-time alerting | [Repo](https://github.com/ayushkp930/SOC-Detection-Engineering-Lab) |
-| **[Windows SOC HomeLab](https://github.com/ayushkp930/Windows-SOC-HomeLab)** | Endpoint Investigation | Live Windows Defender alert triage, ticket workflow & remediation correlation | [Repo](https://github.com/ayushkp930/Windows-SOC-HomeLab) |
-| **[OpenNet Academy](https://github.com/ayushkp930/opennet-academy)** | Networking & GRC Lab | 30 sequential steps, 10 live packet & compliance simulators & SHA-256 QR Master Certificate | [Live](https://ayushkp930.github.io/opennet-academy/) · [Repo](https://github.com/ayushkp930/opennet-academy) |
-
----
-
-## 📊 Activity & Metrics
-
 <div align="center">
 
-<img height="162" src="https://github-readme-stats.vercel.app/api?username=ayushkp930&show_icons=true&hide_border=true&bg_color=0D0E10&title_color=D9F269&icon_color=22D3EE&text_color=E5E7EB&ring_color=34D399" alt="Ayush GitHub Stats" />
+### Open to SOC Analyst · Detection Engineering · Cloud Security Roles
 
-<br />
+<a href="https://www.ayush-cyber-def.tech/"><img src="https://img.shields.io/badge/Portfolio-ayush--cyber--def.tech-0EA5E9?style=for-the-badge&labelColor=0F172A&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBFQTVFOSI%2BPHBhdGggZD0iTTEyIDJMNCA1djYuMDljMCA1LjA1IDMuNDEgOS43NiA4IDEwLjkxIDQuNTktMS4xNSA4LTUuODYgOC0xMC45MVY1bC04LTN6bS0xIDE0bC0zLjUtMy41IDEuNDEtMS40MUwxMSAxMy4xN2w0LjU5LTQuNThMMTcgMTBsLTYgNnoiLz48L3N2Zz4%3D" alt="Portfolio" /></a>
+<a href="mailto:ayush0858e@gmail.com"><img src="https://img.shields.io/badge/Email-ayush0858e%40gmail.com-14B8A6?style=for-the-badge&labelColor=0F172A&logo=gmail&logoColor=14B8A6" alt="Email" /></a>
 
-<img src="https://streak-stats.demolab.com/?user=ayushkp930&theme=dark&hide_border=true&background=0D0E10&stroke=1F2227&ring=D9F269&fire=F59E0B&currStreakLabel=22D3EE&currStreakNum=F3F4F6&sideNums=F3F4F6&sideLabels=9CA3AF&dates=6E737D" alt="Ayush Contribution Streak" />
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Open to SOC Analyst · Detection Engineering · Cloud Security Roles
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ayush--cyber--def.tech-D9F269?style=for-the-badge&logo=shield&logoColor=0D0E10)](https://www.ayush-cyber-def.tech/)
-[![GitHub](https://img.shields.io/badge/GITHUB-@ayushkp930-17191C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushkp930)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:082F49,60:0F1B2B,100:0A0C10&height=105&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,50:0EA5E9,100:0F172A&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
