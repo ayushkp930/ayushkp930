@@ -85,7 +85,7 @@ Email             : ayush0858e@gmail.com
 | **[OpenNet Academy](https://github.com/ayushkp930/opennet-academy)** | Networking & GRC Lab | 30 sequential steps, **10 live packet & compliance simulators** (OSI, TCP, DNSSEC, QUIC, PQC, eBPF) & SHA-256 QR Master Certificate | [Live Demo](https://ayushkp930.github.io/opennet-academy/#/) · [View Repo](https://github.com/ayushkp930/opennet-academy) |
 | **[zero-hour](https://github.com/ayushkp930/zero-hour)** | IR Simulation Game | Offline real-time SOC incident response thriller for Windows x64 — ransomware triage, evidence review, Endless & Pen-Test modes | [Release](https://github.com/ayushkp930/zero-hour/releases/tag/v1.0.0) · [View Repo](https://github.com/ayushkp930/zero-hour) |
 
----
+---  
 
 ## Live Interactive Simulations
 
