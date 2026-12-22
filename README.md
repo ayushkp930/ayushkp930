@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:14B8A6&height=210&section=header&text=Ayush%20Kumar%20Patel&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=SOC%20Analyst%20%7C%20Detection%20Engineering%20%7C%20Cloud%20Security&descAlignY=61&descSize=16&descColor=F8FAFC&animation=fadeIn" width="100%" alt="Ayush Kumar Patel — SOC Analyst Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:14B8A6&height=210&section=header&text=Ayush%20Kumar%20Patel&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=SOC%20Analyst%20%7C%20Cybersecurity%20%7C%20AI%20Security&descAlignY=61&descSize=16&descColor=F8FAFC&animation=fadeIn" width="100%" alt="Ayush Kumar Patel — SOC Analyst Banner" />
 
 <!-- Typing SVG -->
 <a href="https://www.ayush-cyber-def.tech/">
