@@ -5,10 +5,7 @@
 
 <!-- Typing SVG -->
 <a href="https://www.ayush-cyber-def.tech/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=720&lines=<!-- Typing SVG -->
-    <a href="https://www.ayush-cyber-def.tech/">
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1000&color=22D3EE&center=true&vCenter=true&width=780&lines=SOC+Analyst+%7C+Cybersecurity+%7C+AI+Security;Blue+Team+Builder+%E2%80%A2+Threat+Detection+%26+DFIR;Automated+Defense+%7C+SIEM%2FSOAR+%26+AI+Triage" alt="SOC Analyst Role Typing Animation" />
-    </a>" alt="SOC Analyst Role Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1000&color=22D3EE&center=true&vCenter=true&width=780&lines=SOC+Analyst+%7C+Cybersecurity+%7C+AI+Security;Blue+Team+Builder+%E2%80%A2+Threat+Detection+%26+DFIR;Automated+Defense+%7C+SIEM%2FSOAR+%26+AI+Triage" alt="SOC Analyst Role Typing Animation" />
 </a>
 
 <br />
